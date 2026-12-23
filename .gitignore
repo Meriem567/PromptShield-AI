@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.env*
+.streamlit/secrets.toml
+.DS_Store
+logs/
+reports/avant_emsi_fr/
+reports/*.jsonl
+reports/final_predictions.csv
+frontend/*.original
+frontend/*.pre_*
+frontend/pdf_reader.zip

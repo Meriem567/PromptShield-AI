@@ -1,0 +1,22 @@
+[data-testid=stSidebar]{background:linear-gradient(165deg,#14172e,#0b101e 50%);border-right:1px solid #242b40}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent]{padding:1rem}
+[data-testid=stSidebar] [data-testid=stVerticalBlock]{gap:.3rem!important}
+.ps-brand{display:flex;align-items:center;gap:12px;font:700 20px system-ui;letter-spacing:-.7px;padding:0 6px 7px}
+.ps-brand i{display:grid;place-items:center;width:39px;height:43px;clip-path:polygon(50% 0,95% 14%,90% 64%,74% 85%,50% 100%,26% 85%,10% 64%,5% 14%);background:linear-gradient(145deg,#ad8cff,#4e51dc);font:22px system-ui;color:white}
+.ps-brand small{display:block;font:12px system-ui;letter-spacing:0;margin-top:4px;color:#5de0be}
+.ps-brand small.down{color:#ffaf86}
+.ps-group{margin:17px 10px 5px;color:#98a6c5;font:650 11px system-ui;letter-spacing:1.4px}
+[data-testid=stSidebar] .stButton button[kind]{padding:9px 11px!important;justify-content:flex-start;border:1px solid transparent;border-radius:11px;background:transparent;color:#cad2e7;box-shadow:none;transform:none;min-height:40px;text-align:left}
+[data-testid=stSidebar] .stButton button[kind] p{font:500 14px system-ui}
+[data-testid=stSidebar] .stButton button[kind]:hover{background:#202840;color:white}
+[data-testid=stSidebar] .stButton button[kind=primary]{background:linear-gradient(110deg,#392965,#20294d);color:white;border-color:#594889;box-shadow:inset 3px 0 #ab91ff}
+[data-testid=stSidebar] .stButton button[kind] span{color:#b5a3ff}
+[data-testid=stSidebar] .st-key-new_chat button[kind]{border:1px dashed #434c6b}
+
+/* Garder accessible le bouton de réouverture du menu latéral. */
+header[data-testid="stHeader"] {background:transparent!important;box-shadow:none!important;border:none!important;pointer-events:none}
+header[data-testid="stHeader"] [data-testid="stToolbarActions"],
+header[data-testid="stHeader"] [data-testid="stDecoration"],
+header[data-testid="stHeader"] .stAppDeployButton,
+header[data-testid="stHeader"] #MainMenu {display:none!important}
+header[data-testid="stHeader"] button {pointer-events:auto}

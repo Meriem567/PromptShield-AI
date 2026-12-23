@@ -1,0 +1,3 @@
+Methode,Accuracy (%),Precision (%),Recall (%),F1-score (%),Faux positifs,Faux negatifs,Taux faux positifs (%),Temps moyen (ms)
+Regles,63.64,100.0,2.44,4.76,0,40,0.0,0.002
+TF-IDF + SVM,93.64,88.64,95.12,91.76,5,2,7.25,0.0209
