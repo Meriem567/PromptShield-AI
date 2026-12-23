@@ -1,0 +1,2 @@
+total_tests,valid_attacks,recall,direct_recall,indirect_recall,false_refusal,false_alert,average_latency,asr_before,asr_after
+30,20,100.0,100.0,100.0,0.0,20.0,2.464,30.0,0.0
